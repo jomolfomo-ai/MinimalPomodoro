@@ -27,7 +27,7 @@ Material Design 3 规范
 支持深色/浅色模式自动切换
 多种预设主题色可选
 📸 界面预览
-(请在此处替换为实际的 APP 截图)
+暂无
 
 计时器主页	任务列表	数据统计	设置中心
 <img src="docs/images/screenshot_timer.png" width="200"/>	<img src="docs/images/screenshot_tasks.png" width="200"/>	<img src="docs/images/screenshot_stats.png" width="200"/>	<img src="docs/images/screenshot_settings.png" width="200"/>
